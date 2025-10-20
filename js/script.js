@@ -28,7 +28,7 @@ function detectDeviceCapabilities() {
 
 // Countdown Timer Function
 function startCountdown() {
-    const startDate = new Date('2023-11-04T00:00:00');
+    const startDate = new Date('2023-02-24T00:00:00');
     const now = new Date();
     
     // Calculate years, months, days
